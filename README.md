@@ -33,30 +33,28 @@ The project folder contains `Bank Transactions Analysis.pbix` and a `Dashboard S
 
 ![Home Page](images/Home.png)
 
-2. **Overview**  report navigation.
-![Overview](images/Model_1.png)
 
-3. **Revenue and transactions performance**  transaction counts by month, average transaction value and net flow by transaction type, and failed/pending rates by type.
+2. **Revenue and transactions performance**  transaction counts by month, average transaction value and net flow by transaction type, and failed/pending rates by type.
 
 ![Revenue and transactions performance](images/Revenue.png)
 
-4. **Branch performance**  branch volume and value rankings, failed-transaction rates, transaction counts, and net flow.
+3. **Branch performance**  branch volume and value rankings, failed-transaction rates, transaction counts, and net flow.
 
 ![Branch performance](images/Branch.png)
 
-5. **Customers**  account-type outcomes, customer and gender comparisons, top customers by value, and successful transaction value by city.
+4. **Customers**  account-type outcomes, customer and gender comparisons, top customers by value, and successful transaction value by city.
 
 ![Customers](images/Customer.png)
 
-6. **Customers 2**  income, tenure, and credit-score views.
+5. **Customers 2**  income, tenure, and credit-score views.
 
 ![Customers 2](images/Customer_page_2.png)
 
-7. **Channels**  transaction and value share, average transaction value, and failure rate by channel.
+6. **Channels**  transaction and value share, average transaction value, and failure rate by channel.
 
 ![Channels](images/Channels.png)
 
-8. **Risk and Anomalies**  high-value activity, pending transactions, failed transactions by customer, failed rates by credit band, and monthly net flow. 
+7. **Risk and Anomalies**  high-value activity, pending transactions, failed transactions by customer, failed rates by credit band, and monthly net flow. 
 
 ![Risk and Anomalies](images/Risk_and_Anomalies.png)
 
